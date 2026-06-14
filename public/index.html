@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>AI Chat - Your Personal Assistant</title>
+    <link rel="stylesheet" href="/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-robot"></i> AI Chat</h2>
+                <button id="newChatBtn" class="new-chat-btn"><i class="fas fa-plus"></i> New chat</button>
+            </div>
+            <div class="conversation-list">
+                <div class="conv-item active" data-conv="default">
+                    <i class="fas fa-comment"></i> <span>Default chat</span>
+                </div>
+            </div>
+            <div class="sidebar-footer">
+                <div class="status">
+                    <i class="fas fa-circle" style="color: #10a37f; font-size: 10px;"></i> Online
+                </div>
+                <div class="version">v1.0</div>
+            </div>
+        </aside>
+
+        <!-- Main chat area -->
+        <main class="chat-main">
+            <div class="chat-header">
+                <h1>AI Chat</h1>
+                <p>Your personal assistant</p>
+            </div>
+            <div class="messages-container" id="messagesContainer">
+                <div class="welcome-message">
+                    <div class="avatar ai-avatar"><i class="fas fa-brain"></i></div>
+                    <div class="message-bubble ai-bubble">
+                        Hello! I'm an AI assistant. Ask me anything — coding, recipes, philosophy, or just chat. What's on your mind?
+                    </div>
+                </div>
+            </div>
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <textarea id="userInput" placeholder="Send a message..." rows="1"></textarea>
+<button id="imageBtn" class="image-btn" title="Generate image from your message"><i class="fas fa-paperclip"></i></button>
+<button id="sendBtn" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+                </div>
+                <div class="input-footer">
+                    <span class="info-text">AI may make mistakes. Free API may have delays.</span>
+                    <button id="clearChatBtn" class="clear-btn"><i class="fas fa-trash-alt"></i> Clear</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>

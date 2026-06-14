@@ -1,0 +1,14 @@
+{
+  "name": "ai-chat-site",
+  "version": "1.0.0",
+  "description": "ChatGPT-like AI website using Hugging Face DialoGPT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.5.0",
+    "dotenv": "^16.3.1"
+  }
+}
